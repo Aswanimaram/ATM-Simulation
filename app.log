@@ -1,0 +1,22 @@
+[2025-08-25 10:41:34,440 - INFO] - Welcome to the online codegnan Banking
+[2025-08-25 10:42:04,609 - INFO] - User credenctials are 12345 and 6789
+[2025-08-25 10:42:04,610 - DEBUG] - User in login page
+[2025-08-25 10:42:04,610 - INFO] - User successfully logined
+[2025-08-25 10:42:04,614 - INFO] - ('1. Balance\n', '2. withdraw\n', '3. deposite\n', '4. Transfer\n', '5. History\n', '6.exit\n')
+[2025-08-25 10:42:09,472 - INFO] - selected operation is 1. Balance
+
+[2025-08-25 10:48:50,384 - INFO] - Welcome to the online codegnan Banking
+[2025-08-25 10:49:01,466 - INFO] - User credenctials are 12345 and 6789
+[2025-08-25 10:49:01,467 - DEBUG] - User in login page
+[2025-08-25 10:49:01,467 - INFO] - User successfully logined
+[2025-08-25 10:49:01,468 - INFO] - ('1. Balance\n', '2. withdraw\n', '3. deposite\n', '4. Transfer\n', '5. History\n', '6.exit\n')
+[2025-08-25 10:49:03,745 - INFO] - selected operation is 1. Balance
+
+[2025-08-25 10:49:03,745 - INFO] - User in balence page
+[2025-08-25 10:49:03,745 - INFO] - 12345 user current balence is 1000
+[2025-08-25 10:49:03,746 - DEBUG] - User in login page
+[2025-08-25 10:49:03,747 - INFO] - User successfully logined
+[2025-08-25 10:49:03,750 - INFO] - ('1. Balance\n', '2. withdraw\n', '3. deposite\n', '4. Transfer\n', '5. History\n', '6.exit\n')
+[2025-08-25 10:49:06,725 - INFO] - selected operation is 2. withdraw
+
+[2025-08-25 10:49:06,726 - INFO] - User in withdraw page
